@@ -22,12 +22,17 @@
 
 # Bonus Features
 
+## Search
+- A user will be able to search through their notes/notebooks
+
+## Reminders 
+- A user will be able to create, update, and delete reminders in their notes 
+
+## Auto Save
+- When creating/updating a note it will automatically save
+
 ## Sending Notes
 - A user will be able to send notes to another user
 - A user will be able to receive a note from another user
 
-## Search
-- A user will be able to search through their notes/notebooks
 
-## Auto Save
-- When creating/updating a note it will automatically save
