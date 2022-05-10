@@ -2,7 +2,7 @@
 
 - C: As a new user, I'd like to be able to sign up for an account so that I can start organizing my ideas.
 - R: As a current user, I want to be able to see that I am logged in
-- U: As a current user, I would like to be able to change my profile pic and username
+- U: As a current user, I would like to be able to change my profile picture and/or username
 
 
 # Notebooks
